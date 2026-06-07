@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Faruk Motors | Buy & Sell Scooters & Bikes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top announcement bar -->
+    <div id="topBar" class="top-bar" aria-live="polite">
+        <div class="top-bar-inner">
+            <div class="ticker" id="ticker">Special launch offer: Get 10% off service packages — Limited time!</div>
+            <button id="topBarClose" class="topbar-close" aria-label="Close offer">&times;</button>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">M Faruk <span>Motors</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Buy Scooter</a></li>
+                <li><a href="#">Sell Scooter</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="login-btn">Login</button>
+                <button class="signup-btn">Sell Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Buy & Sell Scooters Across Bangladesh</h1>
+            <p>Trusted listings, verified sellers and up-to-date prices. Find your next scooter today.</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by brand, model or location...">
+                <button id="searchBtn"><i class="fas fa-search"></i> Search</button>
+            </div>
+            <div class="hero-sub">
+                <div class="hero-location">
+                    <label for="heroLocation">Location:</label>
+                    <select id="heroLocation">
+                        <option>Dhaka</option>
+                        <option>Chattogram</option>
+                        <option>Sylhet</option>
+                        <option>Khulna</option>
+                        <option>Rajshahi</option>
+                        <option>Barishal</option>
+                    </select>
+                </div>
+                <div class="hero-offer">
+                    <strong>Offer:</strong>
+                    <span id="heroOfferText">Get 10% off service packages — Limited time!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <aside class="sidebar">
+            <h3>Refine Results</h3>
+            <div class="filter-group">
+                <label>Brand</label>
+                <select id="brandFilter">
+                    <option value="all">All Brands</option>
+                    <option value="Honda">Honda</option>
+                    <option value="Yamaha">Yamaha</option>
+                    <option value="Suzuki">Suzuki</option>
+                    <option value="TVS">TVS</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Max Price</label>
+                <input type="range" min="50000" max="400000" value="400000" id="priceRange">
+                <p>Up to: <span id="priceValue">৳ 4,00,000</span></p>
+            </div>
+            <div class="filter-group">
+                <label>Sort By</label>
+                <select id="sortSelect">
+                    <option value="featured">Featured</option>
+                    <option value="priceAsc">Price: Low to High</option>
+                    <option value="priceDesc">Price: High to Low</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <button id="resetFilters" class="btn-reset">Reset Filters</button>
+            </div>
+        </aside>
+
+        <section class="listings" id="listings">
+            <div class="listings-head">
+                <h2 id="listing-title">Featured Scooters</h2>
+                <p id="resultsCount">Showing <span id="count"></span> results</p>
+            </div>
+            <div class="scooter-grid" id="scooterGrid">
+                <!-- Data will come from JavaScript -->
+            </div>
+        </section>
+
+        <!-- Medium price picks -->
+        <section class="listings">
+            <div class="listings-head">
+                <h2>Medium Price Picks</h2>
+                <p class="subtext">Balanced performance and value</p>
+            </div>
+            <div class="scooter-grid" id="mediumGrid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- High / Premium picks -->
+        <section class="listings">
+            <div class="listings-head">
+                <h2>Premium & High Price</h2>
+                <p class="subtext">Top-tier scooters and bikes</p>
+            </div>
+            <div class="scooter-grid" id="highGrid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Details Modal -->
+    <div id="detailModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+                <div class="footer-col about">
+                <div class="logo">M Faruk <span>Motors</span></div>
+                <p>M Faruk Motors — Buy and sell new & used scooters and bikes across Bangladesh. Trusted listings, verified sellers, and reliable support to make your next ride easy.</p>
+                <div class="social">
+                    <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#listings">Buy Scooters</a></li>
+                    <li><a href="#sell">Sell Your Scooter</a></li>
+                    <li><a href="#blog">Blog & Reviews</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact">
+                <h4>Contact</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                <p><i class="fas fa-phone"></i> +880 1234 567890</p>
+                <p><i class="fas fa-envelope"></i> support@mfarukmotors.com</p>
+            </div>
+
+            <div class="footer-col newsletter">
+                <h4>Newsletter</h4>
+                <p>Get updates on new listings and promotions. No spam — unsubscribe anytime.</p>
+                <form id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+                    <button type="submit" class="signup-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> M Faruk Motors — All rights reserved. <a href="#">Terms</a> · <a href="#">Privacy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
